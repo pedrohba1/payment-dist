@@ -60,7 +60,7 @@ $ forge test
 $ forge fmt
 ```
 
-### Gas Snapshots
+### Gas Snapshots 
 
 ```shell
 $ forge snapshot
@@ -68,8 +68,20 @@ $ forge snapshot
 
 ### Anvil
 
+This will run a test instance for anvil that
+
 ```shell
-$ anvil
+anvil \
+  --mnemonic "test test test test test test test test test test test junk" \
+  --derivation-path "m/44'/60'/0'/0/" \
+  --accounts 10 \
+  --balance 10000 \
+  --chain-id 31337 \
+  --timestamp 1700000000 \
+  --gas-limit 30000000 \
+  --base-fee 0 \
+  --host 127.0.0.1 \
+  --port 8545
 ```
 
 ### Deploy
